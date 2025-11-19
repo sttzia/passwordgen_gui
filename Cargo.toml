@@ -1,0 +1,11 @@
+[package]
+name = "passwordgen_gui"
+version = "0.1.0"
+edition = "2021"
+description = "GUI password generator using a conservative set of special characters"
+license = "MIT"
+
+[dependencies]
+iced = "0.12"
+rand = "0.8"
+arboard = "3.6"
